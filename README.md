@@ -26,7 +26,7 @@ To address this, we developed **HCCceR**, a computational framework that:
 | `HCCceR.R` | **Core network inference**: `ccsn_edge()` — conditional cell-specific network edge statistic; `Scene()` — infer sample-specific ceRNA networks; `Sim.network()` — network similarity matrix; `Averg_Duplicate()` — average duplicate gene expression |
 | `HCCceR_analysis.R` | **Downstream analysis** (17 functions in 4 modules): (A) NDM construction and visualization, (B) heterogeneity analysis, (C) differential network analysis, (D) dark gene identification and clinical analysis |
 | `Case_study.R` | Complete pipeline demonstrating the full HCCceR workflow |
-| `Data/` | Example input data: `cell_HCC_miRNA.RData`, `cell_HCC_mRNA.RData` |
+| `Data/` | Example input data: `cell_HCC_miRNA.RData`, `cell_HCC_mRNA.RData`, `miRTarBase_v10.0+TarBase_v9.0.RData` |
 | `HCCceR_schematic.png` | Method overview figure |
 
 ## Analysis Pipeline
