@@ -81,19 +81,11 @@ source("HCCceR_analysis.R")
 # Load example single-cell data
 load("Data/cell_HCC_miRNA.RData")
 load("Data/cell_HCC_mRNA.RData")
-
-# Preprocess
-miR <- log2(cell_HCC_miRNA + 1)
-mR  <- log2(cell_HCC_mRNA + 1)
-miR <- Averg_Duplicate(miR)
-mR  <- Averg_Duplicate(mR)
-miR <- miR[, apply(miR, 2, sd) > 0]
-mR  <- mR[, apply(mR, 2, sd) > 0]
+load("Data/miRTarBase_v10.0+TarBase_v9.0.RData")
 
 # Infer cell-specific ceRNA networks
 # NOTE: Pre-computed result (~500 MB) available at [Google Drive / Zenodo link]
-# load("SceneceRInt_0.5.RData")
-# SceneceRInt <- Scene(miR, mR, miRTarget)
+SceneceRInt <- Scene(miR, mR, miRTarget)
 
 # Construct Network Degree Matrix
 degree_matrix <- build_degree_matrix(SceneceRInt)
