@@ -7,9 +7,9 @@ Competing endogenous RNA (ceRNA) networks play a critical role in post-transcrip
 
 To address this, we developed **HCCceR**, a computational framework that:
 
-1. **Infers cell-specific ceRNA networks** from single-cell miRNA-mRNA co-expression data using the conditional Cell-Specific Network (c-CSN) algorithm, identifying sample-specific miRNA-mediated sponge interactions.
-2. **Characterizes network heterogeneity** through cell-cell crosstalk analysis, network similarity computation, and conserved versus rewired edge classification.
-3. **Identifies molecular subtypes** via hierarchical clustering of network similarity matrices, enabling patient stratification based on regulatory network topology.
+1. **Infers cell-specific ceRNA networks** from single-cell miRNA-mRNA co-expression data and miRNA-target data.
+2. **Characterizes network heterogeneity** through network similarity computation, and conserved versus rewired edge classification. Finally cell-cell crosstalk analysis.
+3. **Identifies molecular subtypes** hierarchical clustering of network similarity matrices, enabling patient stratification based on regulatory network topology.
 4. **Performs differential network analysis** using limma-based testing on gene-level network degrees, followed by GO and KEGG pathway enrichment for functional interpretation.
 5. **Discovers "dark genes"** — genes exhibiting significant network degree changes but stable expression across subtypes — and evaluates their clinical relevance through risk score modeling, survival analysis, and immune infiltration correlation.
 
