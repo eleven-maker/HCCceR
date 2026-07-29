@@ -36,25 +36,23 @@ miRNA expression + mRNA expression + miRNA-target interactions
        |
        v
   Scene()  -->  SceneceRInt (cell-specific ceRNA networks)
-       |
-       +--> build_crosstalk_network()  -->  Cell-cell crosstalk
-       |
+       |         | 
+       |         +--> Overlap_net_fast() + classify_conserved_rewired()
+       v         
+  Sim.network()--> build_crosstalk_network()  -->  Cell-cell crosstalk
+       |         |
+       |         +--> plot_Cluster() --> Subtype classification
        v
   build_degree_matrix()  -->  NDM (gene x cell network degree matrix)
-       |
-       +--> plot_boxplot() + plot_tsne_pdf()  -->  NDM/GEM visualization
-       |
-       +--> Sim.network() --> plot_Cluster() --> Subtype classification
        |         |
        |         +--> limma_differential_analysis() --> Volcano plots
-       |         +--> run_GO_enrichment() + run_KEGG_enrichment()
-       |
+       |         +--> run_GO_enrichment() + run_KEGG_enrichment()      
+       |         +--> plot_boxplot() + plot_tsne_pdf()  -->  NDM/GEM visualization
+       v
        +--> diff_test_fun() + merge_expr_network_dark()  -->  Dark genes
-       |         |
-       |         +--> Overlap_net_fast() + classify_conserved_rewired()
-       |
-       +--> compute_risk_score() + moduleSurvival()  -->  Clinical validation
-       +--> plot_immune_correlation_heatmap()
+                                                              |
+                                                              +--> compute_risk_score() + moduleSurvival()  -->  Clinical validation
+                                                              +--> plot_immune_correlation_heatmap()
 ```
 
 ## Usage
