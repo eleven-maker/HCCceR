@@ -1,0 +1,17 @@
+software	version	role
+R	4.4.1	Reference interpreter, Windows ucrt build
+Bioconductor	3.20	Reference repository release
+BiocManager	1.30.26	Bioconductor installation
+cluster	2.1.8	Clustering and silhouettes
+vegan	2.7.1	PERMANOVA
+limma	3.62.2	Differential network degree and expression
+glmnet	4.1.8	Penalized Cox models
+survival	3.8.3	Survival statistics
+clusterProfiler	4.14.6	GO enrichment
+org.Hs.eg.db	3.19.1	Human gene annotation
+ggplot2	3.5.2	Plotting
+patchwork	1.3.0	Figure layouts
+ggdendro	0.2.0	Dendrogram displays
+survminer	0.5.1	Kaplan–Meier displays
+ComplexHeatmap	2.22.0	Immune signature heatmap
+circlize	0.4.16	Heatmap color mapping
