@@ -17,7 +17,7 @@ HCCceR identifies candidate competitive mRNA–mRNA relationships in individual 
 
 - The [data manifest](data_manifest.tsv) lists source identifiers, exact input filenames, and the checksums of the study files. The original paired profiles are from [GSA CRA001133](https://ngdc.cncb.ac.cn/gsa/browse/CRA001133), and the study used the reprocessed counts from the [Velut et al. source data](https://doi.org/10.1038/s41467-025-60274-7).
 - The [software version list](software_versions.tsv) records the reference packages and versions. The checks were run with R 4.4.1 and Bioconductor 3.20. Install the CRAN and Bioconductor packages listed there before running the corresponding stages.
-- The revised case study uses `SceneceRInt_corrected_RPKM_RPM_window1.RData` and its matching `network_inputs.rds`. The data manifest identifies both files for the Zenodo deposit. The version DOI will be added when the deposit is published.
+-  The revised case study uses `SceneceRInt_corrected_RPKM_RPM_window1.RData` and its matching input file, `network_inputs.rds`. Both files are publicly available on [Zenodo (DOI 10.5281/zenodo.25442165)](https://doi.org/10.5281/zenodo.25442165).
 
 ## Quick start from the precomputed network
 
